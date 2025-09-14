@@ -1,6 +1,3 @@
-# Gmail-Attachment-Downloader-with-Python
-A Python script using the ezgmail library to search Gmail for emails with attachments and download them automatically. Easily fetch files from your Gmail account based on search queries.
-
 # Gmail Attachment Downloader with Python 📂📧
 
 This Python project helps you search your Gmail for emails containing attachments and download them with a simple command-line interface. Built using the `ezgmail` library, it automates the process of retrieving attachments from your inbox based on your search criteria.
